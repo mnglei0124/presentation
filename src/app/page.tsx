@@ -3,6 +3,7 @@ import WeeklySchedule from '@/components/WeeklySchedule';
 import AutomatedReports from '@/components/AutomatedReports';
 import HighComplexityAutomation from '@/components/HighComplexityAutomation';
 import CurrentProject from '@/components/CurrentProject';
+import FurtherGoals from '@/components/FurtherGoals';
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <AutomatedReports />
       <HighComplexityAutomation />
       <CurrentProject />
+      <FurtherGoals />
     </main>
   );
 }

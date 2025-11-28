@@ -6,13 +6,13 @@ import { motion } from 'framer-motion';
 const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
 const scheduleData = [
-  { day: 'Mon', blocks: [{ start: 7, end: 9, label: 'Focus' }] },
-  { day: 'Tue', blocks: [{ start: 7, end: 9, label: 'Focus' }] },
-  { day: 'Wed', blocks: [{ start: 7, end: 12, label: 'Deep Work' }, { start: 16, end: 20, label: 'Review' }] },
-  { day: 'Thu', blocks: [{ start: 7, end: 15, label: 'Dev' }, { start: 18, end: 20, label: 'Wrap-up' }] },
-  { day: 'Fri', blocks: [{ start: 7, end: 22, label: 'Full Day' }] },
-  { day: 'Sat', blocks: [{ start: 7, end: 22, label: 'Full Day' }] },
-  { day: 'Sun', blocks: [{ start: 7, end: 22, label: 'Full Day' }] },
+  { day: 'Mon', blocks: [{ start: 7, end: 9, label: 'Monitoring' }] },
+  { day: 'Tue', blocks: [{ start: 7, end: 9, label: 'Monitoring' }] },
+  { day: 'Wed', blocks: [{ start: 7, end: 12, label: 'Monitoring and Automation' }, { start: 16, end: 20, label: 'Automation' }] },
+  { day: 'Thu', blocks: [{ start: 7, end: 15, label: 'Monitoring and Automation' }, { start: 18, end: 20, label: 'Automation' }] },
+  { day: 'Fri', blocks: [{ start: 7, end: 16, label: 'Course, Automation, Monitoring, Meetings' }] },
+  { day: 'Sat', blocks: [{ start: 7, end: 16, label: 'Automation' }] },
+  { day: 'Sun', blocks: [{ start: 7, end: 16, label: 'Automation' }] },
 ];
 
 const WeeklySchedule = () => {

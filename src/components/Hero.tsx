@@ -15,7 +15,7 @@ const Hero = () => {
         transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative z-10 max-w-4xl"
       >
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
+        <h1 className="text-5xl md:text-5xl font-bold mb-6 tracking-tight">
           Automation <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Portfolio</span> & Work Schedule
         </h1>
         <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
